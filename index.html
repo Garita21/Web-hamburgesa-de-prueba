@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Illo's Burger Shop - Hamburguesas premium 100% ecológicas y sostenibles. Ingredientes de origen local, carne de pasto certificada y sabor inigualable. ¡Pide ahora!">
+    <meta name="keywords" content="hamburguesería ecológica, burger premium, carne de pasto, ingredientes locales, hamburguesa ecológica, Illo's Burger Shop, comida sostenible">
+    <meta name="author" content="Illo's Burger Shop">
+    
+    <!-- Open Graph for Social Media -->
+    <meta property="og:title" content="Illo's Burger Shop | Hamburguesas Premium Ecológicas">
+    <meta property="og:description" content="Sabor premium, ingredientes 100% ecológicos de origen local. Vive la experiencia gastronómica sostenible.">
+    <meta property="og:image" content="assets/images/illo_burger_hero.png">
+    <meta property="og:type" content="website">
+
+    <title>Illo's Burger Shop | Hamburguesas Premium & Ecológicas</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="main-header">
+        <nav class="navbar" id="navbar" aria-label="Navegación principal">
+            <div class="logo">
+                <a href="#inicio" aria-label="Ir al inicio de Illo's Burger Shop">
+                    <span class="logo-text">ILLO'S</span>
+                    <span class="logo-subtext">BURGER SHOP</span>
+                    <span class="eco-badge" title="Ingredientes 100% Ecológicos">ECO</span>
+                </a>
+            </div>
+            
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#inicio" class="active">Inicio</a></li>
+                <li><a href="#menu">Menú</a></li>
+                <li><a href="#compromiso">Compromiso Eco</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+
+            <div class="delivery-links">
+                <a href="https://www.just-eat.es" target="_blank" rel="noopener" class="delivery-btn delivery-justeat" aria-label="Pedir por Just Eat">Just Eat</a>
+                <a href="https://www.ubereats.com" target="_blank" rel="noopener" class="delivery-btn delivery-uber" aria-label="Pedir por Uber Eats">Uber Eats</a>
+                <a href="https://www.glovoapp.com" target="_blank" rel="noopener" class="delivery-btn delivery-glovo" aria-label="Pedir por Glovo">Glovo</a>
+            </div>
+
+            <div class="nav-cta">
+                <a href="#menu" class="btn btn-primary" id="btn-pedir-nav">Pedir Ahora</a>
+            </div>
+
+            <!-- Hamburger menu for mobile -->
+            <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Abrir menú de navegación" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+        <ul class="mobile-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#menu">Menú</a></li>
+            <li><a href="#compromiso">Compromiso Eco</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+        <div class="mobile-delivery">
+            <p>Pide a domicilio:</p>
+            <div class="mobile-delivery-grid">
+                <a href="https://www.just-eat.es" target="_blank" rel="noopener" class="delivery-btn delivery-justeat">Just Eat</a>
+                <a href="https://www.ubereats.com" target="_blank" rel="noopener" class="delivery-btn delivery-uber">Uber Eats</a>
+                <a href="https://www.glovoapp.com" target="_blank" rel="noopener" class="delivery-btn delivery-glovo">Glovo</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero-section" aria-label="Sección de bienvenida">
+        <!-- Parallax Background Elements -->
+        <div class="hero-bg-overlay"></div>
+        <div class="hero-bg-texture"></div>
+        
+        <div class="container hero-container">
+            <!-- Left Side: Interactive 3D Burger & Parallax Ingredients -->
+            <div class="hero-visual-area">
+                <div class="burger-scene-container" id="burger-scene">
+                    
+                    <!-- Interactive Floating Ingredients (Parallax Layers) -->
+                    <!-- Background layers (behind the burger) -->
+                    <div class="parallax-element layer-bg-onion-1" data-depth="0.7" style="--depth: 0.7;">
+                        <!-- Onion Ring SVG -->
+                        <svg viewBox="0 0 100 100" width="90" height="90" aria-hidden="true">
+                            <path d="M 50,10 A 40,40 0 1,0 90,50 A 40,40 0 0,0 50,10 Z M 50,22 A 28,28 0 1,1 22,50 A 28,28 0 0,1 50,22 Z" fill="url(#purpleGradient)" opacity="0.85" filter="drop-shadow(0 10px 10px rgba(0,0,0,0.5))"/>
+                            <defs>
+                                <radialGradient id="purpleGradient" cx="50%" cy="50%" r="50%">
+                                    <stop offset="0%" stop-color="#ea7a8f" />
+                                    <stop offset="70%" stop-color="#b42d54" />
+                                    <stop offset="100%" stop-color="#69102c" />
+                                </radialGradient>
+                            </defs>
+                        </svg>
+                    </div>
+
+                    <div class="parallax-element layer-bg-basil-1" data-depth="0.5" style="--depth: 0.5;">
+                        <!-- Organic Basil Leaf SVG -->
+                        <svg viewBox="0 0 100 100" width="60" height="60" aria-hidden="true">
+                            <path d="M 50,5 C 25,25 20,65 50,95 C 80,65 75,25 50,5 Z" fill="url(#greenGradient1)" filter="drop-shadow(0 8px 8px rgba(0,0,0,0.4))"/>
+                            <path d="M 50,95 C 48,60 35,45 28,30 M 50,80 C 48,55 60,45 68,35" stroke="#a4e15c" stroke-width="1.5" fill="none" opacity="0.6"/>
+                            <defs>
+                                <linearGradient id="greenGradient1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#7bc936" />
+                                    <stop offset="100%" stop-color="#2a660d" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+
+                    <div class="parallax-element layer-bg-tomato-1" data-depth="0.8" style="--depth: 0.8;">
+                        <!-- Tomato Slice SVG -->
+                        <svg viewBox="0 0 100 100" width="100" height="100" aria-hidden="true">
+                            <circle cx="50" cy="50" r="45" fill="url(#tomatoGradient)" filter="drop-shadow(0 12px 12px rgba(0,0,0,0.5))"/>
+                            <!-- Tomato Segments -->
+                            <path d="M 50,50 L 50,15 A 35,35 0 0,1 80,40 Z" fill="#b9131a" opacity="0.9"/>
+                            <path d="M 50,50 L 80,60 A 35,35 0 0,1 55,85 Z" fill="#b9131a" opacity="0.9"/>
+                            <path d="M 50,50 L 20,60 A 35,35 0 0,1 20,40 Z" fill="#b9131a" opacity="0.9"/>
+                            <circle cx="63" cy="30" r="3" fill="#ffd452"/>
+                            <circle cx="70" cy="35" r="3" fill="#ffd452"/>
+                            <circle cx="68" cy="65" r="3" fill="#ffd452"/>
+                            <circle cx="28" cy="50" r="3" fill="#ffd452"/>
+                            <circle cx="50" cy="50" r="7" fill="#de2c35"/>
+                            <circle cx="50" cy="50" r="45" stroke="#900b0c" stroke-width="3" fill="none"/>
+                            <defs>
+                                <radialGradient id="tomatoGradient" cx="50%" cy="50%" r="50%">
+                                    <stop offset="0%" stop-color="#ff4f58" />
+                                    <stop offset="85%" stop-color="#e01a22" />
+                                    <stop offset="100%" stop-color="#900b0c" />
+                                </radialGradient>
+                            </defs>
+                        </svg>
+                    </div>
+
+                    <!-- Main Burger Composite (Photorealistic Gourmet Burger with Exploded Hover) -->
+                    <div class="interactive-burger photorealistic" id="interactive-burger">
+                        <!-- Top Bun Layer -->
+                        <div class="burger-layer layer-bun-top">
+                            <img src="assets/images/hero_burger_main.png" alt="Bun Top" class="hero-burger-img">
+                        </div>
+                        <!-- Patty Layer -->
+                        <div class="burger-layer layer-patty">
+                            <img src="assets/images/hero_burger_main.png" alt="Beef Patty" class="hero-burger-img">
+                        </div>
+                        <!-- Lettuce Layer -->
+                        <div class="burger-layer layer-lettuce">
+                            <img src="assets/images/hero_burger_main.png" alt="Lettuce" class="hero-burger-img">
+                        </div>
+                        <!-- Tomatoes Layer -->
+                        <div class="burger-layer layer-tomatoes">
+                            <img src="assets/images/hero_burger_main.png" alt="Tomatoes" class="hero-burger-img">
+                        </div>
+                        <!-- Onions Layer -->
+                        <div class="burger-layer layer-onions">
+                            <img src="assets/images/hero_burger_main.png" alt="Onions" class="hero-burger-img">
+                        </div>
+                        <!-- Bottom Bun Layer -->
+                        <div class="burger-layer layer-bun-bottom">
+                            <img src="assets/images/hero_burger_main.png" alt="Bun Bottom" class="hero-burger-img">
+                        </div>
+                    </div> <!-- End of Interactive Burger -->
+
+                    <!-- Foreground layers (in front of the burger) -->
+                    <div class="parallax-element layer-fg-onion-2" data-depth="0.9" style="--depth: 0.9;">
+                        <!-- Onion Ring Foreground -->
+                        <svg viewBox="0 0 100 100" width="70" height="70" aria-hidden="true">
+                            <path d="M 50,10 A 40,40 0 1,0 90,50 A 40,40 0 0,0 50,10 Z M 50,25 A 25,25 0 1,1 25,50 A 25,25 0 0,1 50,25 Z" fill="url(#purpleGradient)" opacity="0.9" filter="drop-shadow(0 15px 15px rgba(0,0,0,0.6))"/>
+                        </svg>
+                    </div>
+
+                    <div class="parallax-element layer-fg-basil-2" data-depth="0.6" style="--depth: 0.6;">
+                        <!-- Organic Basil Leaf Foreground -->
+                        <svg viewBox="0 0 100 100" width="55" height="55" aria-hidden="true" style="transform: rotate(45deg);">
+                            <path d="M 50,5 C 25,25 20,65 50,95 C 80,65 75,25 50,5 Z" fill="url(#greenGradient2)" filter="drop-shadow(0 10px 10px rgba(0,0,0,0.5))"/>
+                            <path d="M 50,95 C 48,60 35,45 28,30 M 50,80 C 48,55 60,45 68,35" stroke="#a4e15c" stroke-width="1.5" fill="none" opacity="0.6"/>
+                            <defs>
+                                <linearGradient id="greenGradient2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#9bf244" />
+                                    <stop offset="100%" stop-color="#3c8a14" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+
+                    <div class="parallax-element layer-fg-cheese-drip" data-depth="1.1" style="--depth: 1.1;">
+                        <!-- Floating Cheddar Drop SVG -->
+                        <svg viewBox="0 0 50 100" width="30" height="60" aria-hidden="true">
+                            <path d="M 25,10 C 35,30 50,60 40,80 C 30,95 10,95 5,80 C -5,60 15,30 25,10 Z" fill="url(#cheeseGradient)" filter="drop-shadow(0 12px 10px rgba(0,0,0,0.5))"/>
+                        </svg>
+                    </div>
+
+                    <div class="parallax-element layer-fg-bacon-crumb" data-depth="1.2" style="--depth: 1.2;">
+                        <!-- Crunchy bacon piece -->
+                        <svg viewBox="0 0 60 40" width="40" height="30" aria-hidden="true" style="transform: rotate(-25deg);">
+                            <path d="M 5,20 Q 20,5 30,22 Q 45,5 55,20 L 52,28 Q 42,15 30,30 Q 18,15 8,28 Z" fill="url(#baconGradient)" filter="drop-shadow(0 8px 8px rgba(0,0,0,0.6))"/>
+                            <defs>
+                                <linearGradient id="baconGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#801515" />
+                                    <stop offset="40%" stop-color="#590808" />
+                                    <stop offset="60%" stop-color="#d46a6a" />
+                                    <stop offset="100%" stop-color="#400404" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Right Side: Content & Headline -->
+            <div class="hero-content-area">
+                <div class="hero-text-card">
+                    <span class="hero-subtitle">100% Orgánica • 100% Sabor</span>
+                    <h1 class="hero-title">Diseña Tu Burger</h1>
+                    <p class="hero-description">
+                        Elige todos y cada uno de los ingredientes, empezando por los 6 tipos de carne fresca y ecológica de pasto de proveedores locales. Comprometidos con la salud y el medio ambiente.
+                    </p>
+                    
+                    <div class="hero-eco-pills" aria-label="Beneficios ecológicos">
+                        <span class="eco-pill"><span class="icon">🌱</span> Carne de Pasto Eco</span>
+                        <span class="eco-pill"><span class="icon">🌾</span> Pan de Masa Madre</span>
+                        <span class="eco-pill"><span class="icon">🚜</span> Km 0 Directo</span>
+                    </div>
+
+                    <div class="hero-cta-group">
+                        <a href="#menu" class="btn btn-large btn-primary" id="btn-pedir-hero">Pedir Ahora</a>
+                        <a href="#contacto" class="btn btn-large btn-outline">Contacto Directo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories-section" aria-label="Categorías de productos">
+        <div class="container scroll-container-outer">
+            <div class="categories-scroll-wrapper" id="categories-scroll" role="list">
+                
+                <!-- Category Card 1 -->
+                <div class="category-card active" role="listitem" tabindex="0" data-category="a-tu-gusto">
+                    <div class="card-icon-container">
+                        <!-- Custom exploded burger SVG -->
+                        <svg viewBox="0 0 100 100" class="category-svg" aria-hidden="true">
+                            <path d="M 20,40 C 20,20 35,10 50,10 C 65,10 80,20 80,40 Z" fill="#b86d23"/>
+                            <rect x="22" y="47" width="56" height="5" rx="2" fill="#ffb100"/>
+                            <ellipse cx="50" cy="62" rx="30" ry="8" fill="#542e23"/>
+                            <path d="M 25,72 C 25,72 35,68 50,68 C 65,68 75,72 75,72 C 75,72 78,85 70,88 C 62,90 50,90 50,90 C 50,90 38,90 30,88 C 22,85 25,72 25,72 Z" fill="#c47a2f"/>
+                        </svg>
+                    </div>
+                    <span class="category-title">Burger A Tu Gusto</span>
+                </div>
+
+                <!-- Category Card 2 -->
+                <div class="category-card" role="listitem" tabindex="0" data-category="smash">
+                    <div class="card-icon-container">
+                        <!-- Smash burger SVG -->
+                        <svg viewBox="0 0 100 100" class="category-svg" aria-hidden="true">
+                            <path d="M 22,42 C 22,25 35,15 50,15 C 65,15 78,25 78,42 Z" fill="#b86d23"/>
+                            <path d="M 15,48 L 85,50 Q 80,62 75,56 Q 60,68 50,56 Q 40,65 30,55 Z" fill="#ffb100"/>
+                            <ellipse cx="50" cy="62" rx="36" ry="4" fill="#3b1d14"/>
+                            <path d="M 20,70 C 20,70 30,66 50,66 C 70,66 80,70 80,70 C 80,70 82,82 72,85 C 50,88 50,88 28,85 C 18,82 20,70 20,70 Z" fill="#c47a2f"/>
+                        </svg>
+                    </div>
+                    <span class="category-title">Smash Burgers</span>
+                </div>
+
+                <!-- Category Card 3 -->
+                <div class="category-card" role="listitem" tabindex="0" data-category="premium">
+                    <div class="card-icon-container">
+                        <!-- Gourmet Burger with Skewer SVG -->
+                        <svg viewBox="0 0 100 100" class="category-svg" aria-hidden="true">
+                            <!-- Stick -->
+                            <rect x="49" y="2" width="2" height="40" fill="#c29f68"/>
+                            <circle cx="50" cy="5" r="4" fill="#60ad1a"/>
+                            <!-- Burger -->
+                            <path d="M 25,45 C 25,30 35,20 50,20 C 65,20 75,30 75,45 Z" fill="#a15911"/>
+                            <path d="M 20,50 Q 50,45 80,50 L 78,56 Q 50,52 22,56 Z" fill="#ff9900"/>
+                            <ellipse cx="50" cy="64" rx="28" ry="8" fill="#4d1b0c"/>
+                            <path d="M 20,59 Q 50,68 80,59" stroke="#8ae03f" stroke-width="4" fill="none"/>
+                            <path d="M 25,72 C 25,72 35,68 50,68 C 65,68 75,72 75,72 C 75,72 78,82 70,85 C 50,88 50,88 30,85 C 22,82 25,72 25,72 Z" fill="#a15911"/>
+                        </svg>
+                    </div>
+                    <span class="category-title">Burgers Premium</span>
+                </div>
+
+                <!-- Category Card 4 -->
+                <div class="category-card" role="listitem" tabindex="0" data-category="sandwiches">
+                    <div class="card-icon-container">
+                        <!-- Sandwich SVG -->
+                        <svg viewBox="0 0 100 100" class="category-svg" aria-hidden="true">
+                            <path d="M 15,75 L 85,75 L 50,25 Z" fill="#e8c490"/>
+                            <path d="M 15,75 L 85,75 L 50,25 Z" stroke="#a67841" stroke-width="3" fill="none"/>
+                            <path d="M 20,73 L 80,73" stroke="#8ae03f" stroke-width="6" stroke-linecap="round"/>
+                            <path d="M 25,70 L 75,70" stroke="#b9131a" stroke-width="4"/>
+                            <path d="M 30,66 L 70,66" stroke="#ffcf33" stroke-width="5"/>
+                        </svg>
+                    </div>
+                    <span class="category-title">Sándwiches</span>
+                </div>
+
+                <!-- Category Card 5 -->
+                <div class="category-card" role="listitem" tabindex="0" data-category="hotdogs">
+                    <div class="card-icon-container">
+                        <!-- Hot Dog SVG -->
+                        <svg viewBox="0 0 100 100" class="category-svg" aria-hidden="true">
+                            <!-- Bun back -->
+                            <rect x="25" y="30" width="50" height="40" rx="15" fill="#d69046" transform="rotate(-15 50 50)"/>
+                            <!-- Sausage -->
+                            <rect x="15" y="40" width="70" height="20" rx="10" fill="#a63c3c" transform="rotate(-15 50 50)"/>
+                            <!-- Mustard -->
+                            <path d="M 22,46 Q 30,30 38,48 Q 46,32 54,49 Q 62,34 70,51 Q 78,36 83,50" fill="none" stroke="#ffd11a" stroke-width="4" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <span class="category-title">Hot Dog XXL</span>
+                </div>
+
+                <!-- Category Card 6 -->
+                <div class="category-card" role="listitem" tabindex="0" data-category="raciones">
+                    <div class="card-icon-container">
+                        <!-- French Fries SVG -->
+                        <svg viewBox="0 0 100 100" class="category-svg" aria-hidden="true">
+                            <rect x="30" y="50" width="40" height="40" fill="#e01a22" rx="4"/>
+                            <rect x="35" y="55" width="30" height="30" fill="#ffffff" rx="2"/>
+                            <!-- Fries -->
+                            <rect x="33" y="15" width="6" height="40" fill="#ffd452" rx="2" transform="rotate(-10 33 15)"/>
+                            <rect x="42" y="10" width="6" height="45" fill="#ffc312" rx="2"/>
+                            <rect x="51" y="8" width="6" height="48" fill="#ffd452" rx="2" transform="rotate(5 51 8)"/>
+                            <rect x="60" y="18" width="6" height="38" fill="#ffc312" rx="2" transform="rotate(15 60 18)"/>
+                            <rect x="37" y="25" width="6" height="30" fill="#ffc312" rx="2" transform="rotate(5 37 25)"/>
+                            <rect x="55" y="20" width="6" height="35" fill="#ffd452" rx="2" transform="rotate(-5 55 20)"/>
+                        </svg>
+                    </div>
+                    <span class="category-title">Raciones</span>
+                </div>
+
+                <!-- Category Card 7 -->
+                <div class="category-card" role="listitem" tabindex="0" data-category="postres">
+                    <div class="card-icon-container">
+                        <!-- Cake / Dessert SVG -->
+                        <svg viewBox="0 0 100 100" class="category-svg" aria-hidden="true">
+                            <path d="M 20,75 L 80,75 L 75,40 L 25,40 Z" fill="#ebd2b0"/>
+                            <!-- Cream on top -->
+                            <path d="M 25,40 Q 50,30 75,40 L 75,45 L 25,45 Z" fill="#ffffff"/>
+                            <!-- Strawberry syrup -->
+                            <path d="M 25,43 Q 35,48 45,43 Q 55,48 65,43 Q 75,48 78,43 L 78,47 Q 75,52 65,47 Q 55,52 45,47 Q 35,52 25,47 Z" fill="#b9131a"/>
+                            <circle cx="50" cy="25" r="7" fill="#de2c35"/>
+                            <path d="M 50,25 Q 55,10 60,12" stroke="#2a660d" stroke-width="2" fill="none"/>
+                            <!-- Base plate -->
+                            <ellipse cx="50" cy="78" rx="38" ry="6" fill="#dedede"/>
+                        </svg>
+                    </div>
+                    <span class="category-title">Postres</span>
+                </div>
+
+                <!-- Category Card 8 -->
+                <div class="category-card" role="listitem" tabindex="0" data-category="milkshakes">
+                    <div class="card-icon-container">
+                        <!-- Milkshake SVG -->
+                        <svg viewBox="0 0 100 100" class="category-svg" aria-hidden="true">
+                            <path d="M 35,80 L 65,80 L 70,30 L 30,30 Z" fill="#f5cbd9" opacity="0.8"/>
+                            <!-- Glass contours -->
+                            <path d="M 33,80 L 67,80 L 72,28 L 28,28 Z" stroke="#ffffff" stroke-width="3" fill="none"/>
+                            <!-- Whipped cream -->
+                            <path d="M 28,28 C 28,15 40,10 50,10 C 60,10 72,15 72,28 Z" fill="#ffffff"/>
+                            <circle cx="50" cy="8" r="4" fill="#de2c35"/>
+                            <!-- Straw -->
+                            <line x1="45" y1="35" x2="25" y2="2" stroke="#b9131a" stroke-width="5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <span class="category-title">Milkshakes</span>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Products / Menu Section -->
+    <main id="menu" class="menu-section" aria-label="Menú de hamburguesas y productos">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Nuestras burgers estrella</span>
+                <h2 class="section-title">El Menú Ecológico de Illo's</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="products-grid" id="products-grid">
+                
+                <!-- Product 1: La Illo Smash Eco -->
+                <article class="product-card" data-category="smash">
+                    <span class="eco-label" title="Producto de proximidad Km 0">🌱 100% Eco</span>
+                    <div class="product-image-wrapper">
+                        <!-- SVG graphic representation of Smash Burger -->
+                        <div class="product-svg-placeholder">
+                            <svg viewBox="0 0 100 100" width="100%" height="100%" aria-hidden="true">
+                                <ellipse cx="50" cy="80" rx="35" ry="8" fill="rgba(0,0,0,0.15)"/>
+                                <path d="M 20,45 C 20,30 32,20 50,20 C 68,20 80,30 80,45 Z" fill="#b86d23"/>
+                                <path d="M 12,50 L 88,52 C 88,52 85,62 75,58 Q 50,68 25,58 C 15,62 12,50 12,50 Z" fill="#ffb100"/>
+                                <ellipse cx="50" cy="65" rx="38" ry="6" fill="#3b1d14"/>
+                                <path d="M 15,72 C 15,72 25,68 50,68 C 75,68 85,72 85,72 C 85,72 88,80 80,82 C 70,84 50,84 50,84 C 50,84 30,84 20,82 C 12,80 15,72 15,72 Z" fill="#c47a2f"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">
+                            <h3 class="product-name">La Illo Smash Eco</h3>
+                            <span class="product-price">11.90€</span>
+                        </div>
+                        <p class="product-desc">Dos patties de ternera ecológica de 80g súper smash, queso cheddar bio derretido, cebolla de la huerta, pepinillos caseros y nuestra salsa secreta Illo.</p>
+                        <div class="product-ingredients-origin">
+                            <strong>Origen:</strong> Ternera del Pirineo, Queso de Cantabria, Pan artesano.
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn btn-small btn-primary add-to-cart-btn" data-product="La Illo Smash Eco" data-price="11.90">Añadir al pedido</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 2: La Eco Premium (FEATURED WITH PHOTO) -->
+                <article class="product-card featured" data-category="premium">
+                    <span class="eco-label" title="Ganadora del premio al sabor ecológico 2026">⭐ La Más Vendida</span>
+                    <div class="product-image-wrapper">
+                        <!-- Real Image from Workspace Assets -->
+                        <img src="assets/images/illo_burger_hero.png" alt="Hamburguesa La Eco Premium de Illo's con patatas fritas ecológicas" class="product-img" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">
+                            <h3 class="product-name">La Eco Premium</h3>
+                            <span class="product-price">14.50€</span>
+                        </div>
+                        <p class="product-desc">180g de carne de ternera eco madurada, pan de masa madre brioche, bacon ecológico crujiente, cheddar de leche cruda local, lechuga de la huerta y cebolla caramelizada con miel orgánica.</p>
+                        <div class="product-ingredients-origin">
+                            <strong>Origen:</strong> Carne gallega certificada, Pan de masa madre ecológico de obrador local.
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn btn-small btn-primary add-to-cart-btn" data-product="La Eco Premium" data-price="14.50">Añadir al pedido</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 3: La Cabra & Miel Bio -->
+                <article class="product-card" data-category="premium">
+                    <span class="eco-label" title="Queso de cabra ecológico artesano">🐐 Bio Cabra</span>
+                    <div class="product-image-wrapper">
+                        <div class="product-svg-placeholder">
+                            <svg viewBox="0 0 100 100" width="100%" height="100%" aria-hidden="true">
+                                <ellipse cx="50" cy="80" rx="35" ry="8" fill="rgba(0,0,0,0.15)"/>
+                                <path d="M 20,40 C 20,25 32,15 50,15 C 68,15 80,25 80,40 Z" fill="#a15911"/>
+                                <!-- Goat cheese white slab -->
+                                <rect x="25" y="43" width="50" height="10" rx="2" fill="#fcfcfc" stroke="#eaeaea"/>
+                                <ellipse cx="50" cy="62" rx="32" ry="7" fill="#4d1b0c"/>
+                                <!-- Caramelized onions green/brown -->
+                                <path d="M 22,54 Q 50,48 78,54" stroke="#704300" stroke-width="4" fill="none"/>
+                                <path d="M 25,72 C 25,72 35,68 50,68 C 65,68 75,72 75,72 C 75,72 78,80 70,82 C 60,84 50,84 50,84 C 50,84 30,84 20,82 C 12,80 15,72 15,72 Z" fill="#a15911"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">
+                            <h3 class="product-name">La Cabra & Miel Bio</h3>
+                            <span class="product-price">13.80€</span>
+                        </div>
+                        <p class="product-desc">150g de carne de ternera eco, rulo de cabra artesano de quesería de montaña, cebolla pochada a fuego lento, nueces picadas y un chorrito de miel ecológica pura de bosque.</p>
+                        <div class="product-ingredients-origin">
+                            <strong>Origen:</strong> Rulo de cabra de Guadarrama, Miel silvestre ecológica de apicultor local.
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn btn-small btn-primary add-to-cart-btn" data-product="La Cabra & Miel Bio" data-price="13.80">Añadir al pedido</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 4: Veggie Green Bio -->
+                <article class="product-card" data-category="a-tu-gusto">
+                    <span class="eco-label" title="100% vegetariano, apto para veganos bajo petición">🌱 Veggie Bio</span>
+                    <div class="product-image-wrapper">
+                        <div class="product-svg-placeholder">
+                            <svg viewBox="0 0 100 100" width="100%" height="100%" aria-hidden="true">
+                                <ellipse cx="50" cy="80" rx="35" ry="8" fill="rgba(0,0,0,0.15)"/>
+                                <path d="M 20,40 C 20,25 32,15 50,15 C 68,15 80,25 80,40 Z" fill="#b86d23"/>
+                                <path d="M 18,48 Q 50,42 82,48" stroke="#8ae03f" stroke-width="6" fill="none"/>
+                                <!-- Veggie red/green patty -->
+                                <ellipse cx="50" cy="60" rx="32" ry="7" fill="#693b12"/>
+                                <!-- Tomato slice showing -->
+                                <ellipse cx="50" cy="52" rx="30" ry="4" fill="#b9131a"/>
+                                <path d="M 25,72 C 25,72 35,68 50,68 C 65,68 75,72 75,72 C 75,72 78,80 70,82 C 60,84 50,84 50,84 C 50,84 30,84 20,82 C 12,80 15,72 15,72 Z" fill="#c47a2f"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">
+                            <h3 class="product-name">Veggie Green Bio</h3>
+                            <span class="product-price">12.50€</span>
+                        </div>
+                        <p class="product-desc">Patty crujiente casero de garbanzos, espinacas y quinoa ecológica, aguacate fresco, tomate ecológico, brotes de alfalfa bio y mayonesa vegana casera de hierbas orgánicas.</p>
+                        <div class="product-ingredients-origin">
+                            <strong>Origen:</strong> Quinoa y legumbres de cooperativa ecológica regional, Aguacate de Málaga.
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn btn-small btn-primary add-to-cart-btn" data-product="Veggie Green Bio" data-price="12.50">Añadir al pedido</button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Eco Compromiso Section -->
+    <section id="compromiso" class="compromiso-section" aria-label="Nuestro compromiso ecológico e ingredientes">
+        <div class="container">
+            <div class="compromiso-grid">
+                
+                <!-- Graphic description of eco values -->
+                <div class="compromiso-text">
+                    <span class="compromiso-tag">Calidad sin atajos</span>
+                    <h2 class="compromiso-title">¿Qué hace a Illo's tan especial y ecológico?</h2>
+                    <p class="compromiso-p">
+                        No somos una hamburguesería más. En Illo's Burger Shop creemos en una gastronomía responsable que respete los ciclos de la naturaleza y apoye a los pequeños agricultores y ganaderos locales.
+                    </p>
+                    
+                    <div class="compromiso-features">
+                        <div class="compromiso-item">
+                            <div class="item-number">01</div>
+                            <div class="item-content">
+                                <h3>Ternera Ecológica Certificada</h3>
+                                <p>Carne de reses criadas en libertad, alimentadas exclusivamente de pasto natural, sin hormonas ni antibióticos.</p>
+                            </div>
+                        </div>
+
+                        <div class="compromiso-item">
+                            <div class="item-number">02</div>
+                            <div class="item-content">
+                                <h3>Huerta Local y de Temporada</h3>
+                                <p>Nuestros tomates, lechugas y cebollas proceden de cooperativas ecológicas locales que no usan pesticidas químicos.</p>
+                            </div>
+                        </div>
+
+                        <div class="compromiso-item">
+                            <div class="item-number">03</div>
+                            <div class="item-content">
+                                <h3>Envases 100% Compostables</h3>
+                                <p>Todo nuestro packaging para llevar se degrada de forma natural en menos de 90 días. Residuo cero para el planeta.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="compromiso-visual">
+                    <div class="eco-certificate-card">
+                        <div class="certificate-header">
+                            <span class="cert-leaf">🌿</span>
+                            <h3>Sello de Calidad Sostenible</h3>
+                        </div>
+                        <p class="cert-desc">Certificamos el origen orgánico y la trazabilidad ecológica de cada uno de los ingredientes de nuestra cocina.</p>
+                        <div class="cert-stats">
+                            <div class="stat-box">
+                                <span class="stat-number">100%</span>
+                                <span class="stat-label">Carne de Pasto</span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-number">Km 0</span>
+                                <span class="stat-label">Hortalizas</span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-number">Bio</span>
+                                <span class="stat-label">Quesos y Panes</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Opening Hours Section -->
+    <section class="info-section" aria-label="Horario y ubicación del local">
+        <div class="container info-grid">
+            
+            <!-- Map Card -->
+            <div class="map-card">
+                <h3 class="info-title">Nuestra Ubicación</h3>
+                <p class="info-desc">Ven a visitarnos en el corazón de la ciudad y disfruta de tus hamburguesas recién hechas en nuestro local eco-diseñado.</p>
+                <address class="address-details">
+                    📍 Calle del Sabor Ecológico, 42, Madrid, España<br>
+                    📞 <a href="tel:+34912345678" class="info-link">+34 912 345 678</a><br>
+                    ✉️ <a href="mailto:info@illosburgershop.com" class="info-link">info@illosburgershop.com</a>
+                </address>
+                <!-- Embedded Google Map -->
+                <div class="map-iframe-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3037.747941655074!2d-3.705886323429399!3d40.4144367554316!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd422f2de634471f%3A0x6bcfd36a94f6c4!2sPlaza%20Mayor%2C%2028012%20Madrid!5e0!3m2!1ses!2ses!4v1720894567232!5m2!1ses!2ses" width="100%" height="220" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Ubicación de Illo's Burger Shop en Google Maps"></iframe>
+                </div>
+            </div>
+
+            <!-- Hours Card -->
+            <div class="hours-card">
+                <h3 class="info-title">Horario de Cocina</h3>
+                <p class="info-desc">Te esperamos con la plancha lista y los ingredientes más frescos.</p>
+                
+                <ul class="hours-list">
+                    <li>
+                        <span class="day">Lunes a Jueves:</span>
+                        <span class="time">13:00 - 16:30 / 19:30 - 23:30</span>
+                    </li>
+                    <li>
+                        <span class="day">Viernes y Sábado:</span>
+                        <span class="time">13:00 - 17:00 / 19:30 - 00:30</span>
+                    </li>
+                    <li>
+                        <span class="day">Domingo:</span>
+                        <span class="time">13:00 - 17:00 / 19:30 - 23:30</span>
+                    </li>
+                </ul>
+
+                <div class="eco-commitment-badge">
+                    <span class="badge-icon">🚲</span>
+                    <div class="badge-text">
+                        <h4>Reparto Eco-Amigable</h4>
+                        <p>Nuestros repartidores propios usan bicicletas eléctricas para mantener las emisiones en cero.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact & Table Booking Form Section -->
+    <section id="contacto" class="contact-section" aria-label="Formulario de contacto">
+        <div class="container">
+            <div class="contact-card">
+                <div class="contact-grid">
+                    
+                    <div class="contact-info-panel">
+                        <h2>Escríbenos o Reserva</h2>
+                        <p>¿Tienes dudas sobre los alérgenos, quieres reservar mesa para un grupo grande o solicitar información sobre eventos privados? Déjanos un mensaje.</p>
+                        
+                        <div class="contact-direct-channels">
+                            <a href="https://wa.me/34912345678" target="_blank" rel="noopener" class="direct-btn whatsapp-btn" aria-label="Escribir por WhatsApp">
+                                <span class="btn-icon">💬</span> Chatea por WhatsApp
+                            </a>
+                            <a href="tel:+34912345678" class="direct-btn phone-btn" aria-label="Llamar por teléfono">
+                                <span class="btn-icon">📞</span> Llámanos: 912 345 678
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-panel">
+                        <!-- Contact Form targeting Web3Forms API -->
+                        <form id="contact-form" class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+                            
+                            <!-- Web3Forms Access Key (User can replace with their actual key) -->
+                            <!-- We set it to a demo key that redirects nicely, but we will intercept with JS for a perfect experience -->
+                            <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
+                            <input type="hidden" name="subject" value="Nuevo mensaje desde la web de Illo's Burger Shop">
+                            <input type="hidden" name="from_name" value="Illo's Burger Web Form">
+                            
+                            <!-- Anti-spam honeypot -->
+                            <input type="checkbox" name="botcheck" class="hidden-honeypot" style="display: none;">
+
+                            <div class="form-group">
+                                <label for="form-name">Nombre completo *</label>
+                                <input type="text" id="form-name" name="name" placeholder="Ej. Juan Pérez" required aria-required="true">
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="form-email">Correo electrónico *</label>
+                                    <input type="email" id="form-email" name="email" placeholder="juan@ejemplo.com" required aria-required="true">
+                                </div>
+                                <div class="form-group">
+                                    <label for="form-phone">Teléfono (opcional)</label>
+                                    <input type="tel" id="form-phone" name="phone" placeholder="600 000 000">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="form-subject-select">Motivo de contacto</label>
+                                <select id="form-subject-select" name="reason">
+                                    <option value="consulta">Consulta de ingredientes / Alérgenos</option>
+                                    <option value="reserva">Reserva de mesa</option>
+                                    <option value="evento">Evento privado / Catering</option>
+                                    <option value="sugerencia">Sugerencias y opiniones</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="form-message">Mensaje *</label>
+                                <textarea id="form-message" name="message" rows="4" placeholder="Escribe aquí tu mensaje detallado..." required aria-required="true"></textarea>
+                            </div>
+
+                            <!-- Consent checkbox for GDPR -->
+                            <div class="form-consent">
+                                <input type="checkbox" id="form-consent-check" name="consent" required aria-required="true">
+                                <label for="form-consent-check">Acepto la política de privacidad y el uso de mis datos para responder a esta consulta.</label>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-submit" id="btn-enviar-form">Enviar Mensaje</button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <span class="logo-text">ILLO'S</span>
+                <span class="logo-subtext">BURGER SHOP</span>
+                <p class="brand-slogan">Sabor gourmet premium y compromiso ecológico real.</p>
+            </div>
+            
+            <div class="footer-links-col">
+                <h4>Enlaces rápidos</h4>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#menu">Menú</a></li>
+                    <li><a href="#compromiso">Compromiso Eco</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-social-col">
+                <h4>Síguenos en redes</h4>
+                <div class="social-icons">
+                    <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram de Illo's Burger Shop" class="social-icon">📸 Instagram</a>
+                    <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook de Illo's Burger Shop" class="social-icon">📘 Facebook</a>
+                    <a href="https://tiktok.com" target="_blank" rel="noopener" aria-label="TikTok de Illo's Burger Shop" class="social-icon">🎵 TikTok</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-flex">
+                <p>&copy; 2026 Illo's Burger Shop. Todos los derechos reservados. Creado con amor ecológico 🌱</p>
+                <div class="footer-legal">
+                    <a href="#cookies">Política de Cookies</a> | 
+                    <a href="#privacidad">Política de Privacidad</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Shopping Cart Widget (Simulates real ordering) -->
+    <div class="cart-widget" id="cart-widget" aria-hidden="true" style="display: none;">
+        <button class="cart-toggle-btn" id="cart-toggle-btn" aria-label="Ver pedido actual">
+            <span class="cart-icon">🛒</span>
+            <span class="cart-count" id="cart-count">0</span>
+            <span class="cart-total" id="cart-total">0.00€</span>
+        </button>
+        <div class="cart-dropdown" id="cart-dropdown">
+            <h4>Tu Pedido Eco</h4>
+            <div class="cart-items" id="cart-items">
+                <!-- Dynamic cart list -->
+            </div>
+            <div class="cart-summary">
+                <div class="summary-line"><span>Subtotal:</span><span id="cart-dropdown-subtotal">0.00€</span></div>
+                <div class="summary-line font-bold"><span>Total (IVA incl.):</span><span id="cart-dropdown-total">0.00€</span></div>
+            </div>
+            <button class="btn btn-primary btn-block" id="btn-finalizar-pedido">Tramitar Pedido (WhatsApp)</button>
+        </div>
+    </div>
+
+    <!-- Notification system for cart actions and form submission -->
+    <div class="notification-container" id="notification-container" aria-live="polite"></div>
+
+    <!-- Contact Form Success Modal -->
+    <div class="modal-overlay" id="success-modal" aria-hidden="true" style="display: none;">
+        <div class="modal-card">
+            <div class="modal-success-icon">✓</div>
+            <h2>¡Mensaje Recibido!</h2>
+            <p>Gracias por contactar con <strong>Illo's Burger Shop</strong>. Tu mensaje ha sido enviado correctamente.</p>
+            <p class="modal-note-local" id="modal-note-local" style="display: none;">
+                💡 <em>Nota de desarrollo:</em> Como estás probando localmente, hemos guardado tu mensaje en el historial de mensajes de la base de datos simulada (Local Storage).
+            </p>
+            <div class="modal-actions">
+                <button class="btn btn-primary" id="btn-cerrar-modal">Cerrar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
